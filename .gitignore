@@ -1,0 +1,21 @@
+bin/
+obj/
+.vs/
+TestResults/
+.DS_Store
+
+# Local bank data, exports, and credentials
+data/
+local/
+*.db
+*.db-*
+*.db3
+*.db3-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+.env
+.env.*
+secrets.json
+appsettings.*.json

@@ -1,0 +1,14 @@
+{
+    "servers": {
+        "akahu-mcp": {
+            "type": "stdio",
+            "command": "dotnet",
+            "args": [
+                "run",
+                "--project",
+                "src/AkahuMcp.Server/AkahuMcp.Server.csproj"
+            ],
+            "cwd": "${workspaceFolder}"
+        }
+    }
+}
