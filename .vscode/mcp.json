@@ -5,8 +5,9 @@
             "command": "dotnet",
             "args": [
                 "run",
+                "--no-build",
                 "--project",
-                "src/AkahuMcp.Server/AkahuMcp.Server.csproj"
+                "src/AkahuMcp.Server"
             ],
             "cwd": "${workspaceFolder}"
         }
