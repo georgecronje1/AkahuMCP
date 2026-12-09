@@ -44,3 +44,7 @@ dotnet run tools/GenerateSampleTransactions.cs
 ```
 
 The generator rebuilds `sample-transactions.json` from a fictional household. It accepts an optional output path.
+
+## License
+
+[MIT](LICENSE)
