@@ -21,11 +21,26 @@ AkahuMCP is a local MCP server for exploring Akahu transactions. It stores settl
    VS Code can reuse the included [workspace configuration](.vscode/mcp.json). Open the checkout as a folder and look for `akahu-mcp` under MCP Servers. See the [VS Code setup guide](https://code.visualstudio.com/docs/agents/reference/mcp-configuration#editor-forwarding-to-copilot) for configuration support.
 
 3. With a fresh local database, ask your client to **run `ping`, then call `import_transactions_from_file` with no arguments**. `ping` returns `pong`, and the import loads 613 fictional transactions. This works without Akahu credentials. The import replaces existing transactions by default.
-4. Try asking “How much did the sample household spend at Afterpay in May 2025 compared with April 2025?”
 
-## Connect your Akahu account (optional)
+### Try the sample
 
-Get an App ID Token and User Access Token from your [Akahu Personal App](https://developers.akahu.nz/docs/personal-apps). From the checkout, store them in .NET User Secrets.
+Ask “How much did the sample household spend at Afterpay in May 2025 compared with April 2025?”
+
+| Month | Afterpay spend |
+| --- | ---: |
+| May 2025 | NZ$92.40 |
+| April 2025 | NZ$320.50 |
+
+May spending was **NZ$228.10 lower** than April.
+
+Two more questions to try after importing the sample:
+
+- How much did the household spend on groceries in May 2025?
+- What were the three largest outgoing totals in May 2025, grouped by merchant or transfer description?
+
+## Connect your Akahu account
+
+To sync your own transactions, get an App ID Token and User Access Token from your [Akahu Personal App](https://developers.akahu.nz/docs/personal-apps). From the checkout, store them in .NET User Secrets.
 
 ```sh
 dotnet user-secrets set "Akahu:AppToken" "<App ID Token>" --project src/AkahuMcp.Server
