@@ -13,6 +13,7 @@ var builder = Host.CreateApplicationBuilder(new HostApplicationBuilderSettings
 });
 
 builder.Configuration.AddUserSecrets<Program>(optional: true);
+builder.Configuration.AddJsonFile("/run/secrets/akahu.json", optional: true, reloadOnChange: false);
 
 builder.Logging.AddConsole(consoleLogOptions =>
 {

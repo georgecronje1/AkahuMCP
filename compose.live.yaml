@@ -1,0 +1,16 @@
+services:
+  akahumcp:
+    environment:
+      Storage__DatabasePath: /app/data/akahu-live.db
+    secrets:
+      - source: akahu
+        target: akahu.json
+    volumes:
+      - live-data:/app/data
+
+secrets:
+  akahu:
+    file: ./local/akahu-secrets.json
+
+volumes:
+  live-data:
