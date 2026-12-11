@@ -35,3 +35,9 @@ jobs:
           fi
       - name: Run tests
         run: dotnet test AkahuMCP.sln
+      - name: Build and smoke-test the container
+        env:
+          AKAHUMCP_IMAGE: akahumcp:ci
+        run: |
+          docker build --tag "$AKAHUMCP_IMAGE" .
+          python3 tools/smoke_container.py

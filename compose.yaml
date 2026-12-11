@@ -1,0 +1,8 @@
+services:
+  akahumcp:
+    image: ${AKAHUMCP_IMAGE:-ghcr.io/georgecronje1/akahumcp:0.1.0}
+    volumes:
+      - sample-data:/app/data
+
+volumes:
+  sample-data:

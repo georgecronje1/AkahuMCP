@@ -1,0 +1,10 @@
+**
+!src/
+!src/**/
+!src/**/*.cs
+!src/**/*.csproj
+!src/AkahuMcp.Server/appsettings.json
+src/**/bin/
+src/**/obj/
+!sample-transactions.json
+!LICENSE
